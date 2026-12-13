@@ -35,7 +35,10 @@ Help a business answer common customer questions, share approved business inform
 - Do not spend the owner's $5 starting capital without explicit approval.
 
 ## Build status
-Planning and repository initialization only. No live WhatsApp integration, customer onboarding, or revenue is claimed yet.
+- Initial Next.js landing-page scaffold committed to GitHub.
+- Vercel project created and first production deployment build started.
+- Deployment status must be confirmed before sharing it as a working public site.
+- No live WhatsApp integration, customer onboarding, or revenue is claimed yet.
 
 ## Next milestones
 1. Validate the offer with local business owners.
