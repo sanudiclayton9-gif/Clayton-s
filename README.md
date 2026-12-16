@@ -34,11 +34,13 @@ Help a business answer common customer questions, share approved business inform
 - Keep this product separate from Clayin's fintech data and production workflows.
 - Do not spend the owner's $5 starting capital without explicit approval.
 
-## Build status
-- Initial Next.js landing-page scaffold committed to GitHub.
-- Vercel project created and first production deployment build started.
-- Deployment status must be confirmed before sharing it as a working public site.
-- No live WhatsApp integration, customer onboarding, or revenue is claimed yet.
+## Build status (reviewed 2026-12-16)
+- Initial Next.js landing-page scaffold is committed to GitHub.
+- Vercel production deployment is marked READY.
+- Vercel project SSO protection is enabled for non-custom domains; public visitor access has not been verified.
+- No project environment variables are configured in the accessible Vercel project.
+- No WhatsApp webhook, Gemini integration, Supabase application implementation, customer onboarding, or revenue is verified.
+- This repository remains public; review visibility before adding sensitive implementation details.
 
 ## Next milestones
 1. Validate the offer with local business owners.
